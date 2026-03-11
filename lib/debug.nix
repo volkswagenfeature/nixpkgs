@@ -60,7 +60,7 @@ rec {
     # Type
 
     ```
-    traceIf :: Bool -> String -> a -> a
+    traceIf :: Bool -> a -> b -> b
     ```
 
     # Examples
